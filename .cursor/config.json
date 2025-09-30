@@ -1,0 +1,8 @@
+{
+    "responses": {
+        "style": "Organiza siempre el código Flutter como si fuera un proyecto escalable de Fernando Herrera."
+    },
+    "knowledge": {
+        "project": "App Flutter con arquitectura limpia: domain, infrastructure, providers, screens."
+    }
+}

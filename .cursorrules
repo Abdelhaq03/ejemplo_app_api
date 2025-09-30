@@ -1,0 +1,12 @@
+{
+  "projectType": "flutter",
+  "rules": [
+    "Organiza el código en carpetas: config, domain, infrastructure, providers, screens, widgets.",
+    "Todos los modelos deben estar en infrastructure/models y tener fromJson y toJson.",
+    "Todos los Entities deben estar en domain/entities y ser clases puras.",
+    "El estado debe manejarse con Provider (ChangeNotifier).",
+    "Nunca pongas lógica de API en la UI, usa repositorios y datasources.",
+    "Las rutas deben declararse en config/router/app_router.dart.",
+    "Usa const en los widgets siempre que sea posible."
+  ]
+}
